@@ -1,5 +1,14 @@
 # Project Progress - SAM_IFC (2026-Q4)
 
+## Q4 release merged into master (SAM_IFC#13) - 2026-12-29
+
+- **PR/status:** [SAM_IFC#13](https://github.com/SAM-BIM/SAM_IFC/pull/13) merged into `master` at `3636c2953716eaca76cbc7f0211e8cd0b719795b` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`867a01f4df22dc6c254ac28eb5e1cc4efb123be7`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_IFC/actions/runs/52542181639).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_IFC#11 merged as `d0d19cd1ea8aa37e584de6264c639c7acb0817e9` (merge commit pinned to approved head `4afc55e1a3fbc9e0f9c46fac3523576fd7a0f65a`; base `sow/2026-Q4` `a3f925b4178d5e53607b8e2c28088f4b56c22807`; validated content `81bf88680ac645be2751981abc3bca385f6da96d`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
